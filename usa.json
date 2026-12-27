@@ -3,6 +3,6 @@
   "country": "United States",
   "title": "Statue of Liberty",
   "description": "The Statue of Liberty stands on Liberty Island in New York Harbor and represents freedom and friendship between France and the United States.",
-  "imageUrl": "https://raw.githubusercontent.com/rsaleh6/world-explorer-data/refs/heads/main/liberty.png",
+"imageUrl": "https://raw.githubusercontent.com/rsaleh6/world-explorer-data/refs/heads/main/liberty-small.jpg",
   "audioUrl": "https://raw.githubusercontent.com/rsaleh6/world-explorer-data/refs/heads/main/liberty.mp3"
 }
