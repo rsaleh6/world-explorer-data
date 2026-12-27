@@ -3,6 +3,6 @@
   "country": "France",
   "title": "Eiffel Tower",
   "description": "The Eiffel Tower is an iconic iron landmark in Paris, built for the 1889 World's Fair and recognized as a symbol of France.",
-  "imageUrl": "https://github.com/rsaleh6/world-explorer-data/blob/main/Eiffel%20Tower%20from%20Champ%20de%20Mars.png",
-  "audioUrl": "https://github.com/rsaleh6/world-explorer-data/blob/main/eiffel.mp3"
+  "imageUrl": "https://raw.githubusercontent.com/rsaleh6/world-explorer-data/refs/heads/main/Eiffel%20Tower%20from%20Champ%20de%20Mars.png",
+  "audioUrl": "https://raw.githubusercontent.com/rsaleh6/world-explorer-data/refs/heads/main/eiffel.mp3"
 }
